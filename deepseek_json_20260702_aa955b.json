@@ -1,0 +1,113 @@
+// src/database/questions.json
+[
+  {
+    "id": "2023_Q01",
+    "year": 2023,
+    "number": 1,
+    "section": "Formação Geral",
+    "category": "formacao_geral",
+    "subcategory": "Interpretação de Texto",
+    "difficulty": "medium",
+    "tags": ["interpretação", "texto", "charge"],
+    "statement": "Leia a charge a seguir e analise as afirmativas sobre a mensagem transmitida.<br><br><em>A charge retrata uma situação onde um indivíduo está sentado em uma poltrona, assistindo televisão, enquanto o mundo ao seu redor desaba. A televisão exibe uma mensagem de 'tudo está bem'.</em><br><br>Com base na leitura da charge, assinale a alternativa correta:",
+    "image": null,
+    "alternatives": [
+      "A charge critica a alienação social provocada pelo excesso de informação dos meios de comunicação.",
+      "A charge demonstra que a televisão é o meio mais confiável para se obter informações sobre a realidade.",
+      "A charge sugere que os problemas do mundo são exagerados pela mídia e que a situação está sob controle.",
+      "A charge ironiza a postura de indiferença e passividade diante de crises sociais e ambientais.",
+      "A charge defende que o entretenimento é essencial para manter a saúde mental em tempos de crise."
+    ],
+    "correctAnswer": 3,
+    "explanation": "A charge utiliza a ironia para criticar a passividade e indiferença das pessoas que, mesmo diante de graves crises (representadas pelo mundo desabando), preferem se alienar através do entretenimento, ignorando os problemas reais.",
+    "source": "ENADE"
+  },
+  {
+    "id": "2023_Q02",
+    "year": 2023,
+    "number": 2,
+    "section": "Formação Geral",
+    "category": "formacao_geral",
+    "subcategory": "Direitos Humanos",
+    "difficulty": "easy",
+    "tags": ["direitos humanos", "constituição", "cidadania"],
+    "statement": "A Constituição Federal de 1988, em seu artigo 5º, estabelece que 'todos são iguais perante a lei, sem distinção de qualquer natureza'. Esse princípio constitucional é fundamental para a garantia dos direitos humanos no Brasil. Sobre esse tema, avalie as asserções a seguir:<br><br>I. O princípio da igualdade formal, por si só, é suficiente para garantir a efetivação dos direitos humanos.<br>II. A igualdade material busca tratar desigualmente os desiguais na medida de suas desigualdades.<br><br>A respeito dessas asserções, assinale a opção correta:",
+    "image": null,
+    "alternatives": [
+      "As asserções I e II são verdadeiras, e a II é uma justificativa correta da I.",
+      "As asserções I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+      "A asserção I é verdadeira, e a II é falsa.",
+      "A asserção I é falsa, e a II é verdadeira.",
+      "As asserções I e II são falsas."
+    ],
+    "correctAnswer": 3,
+    "explanation": "A asserção I é falsa porque a igualdade formal (perante a lei) não é suficiente para garantir direitos humanos — é necessário também buscar a igualdade material. A asserção II é verdadeira, pois expressa o conceito aristotélico de igualdade material, que fundamenta políticas de ações afirmativas.",
+    "source": "ENADE"
+  },
+  {
+    "id": "2022_Q03",
+    "year": 2022,
+    "number": 3,
+    "section": "Formação Geral",
+    "category": "formacao_geral",
+    "subcategory": "Meio Ambiente",
+    "difficulty": "medium",
+    "tags": ["sustentabilidade", "meio ambiente", "desenvolvimento"],
+    "statement": "O conceito de desenvolvimento sustentável, amplamente discutido a partir do Relatório Brundtland (1987), propõe um modelo de desenvolvimento que atenda às necessidades do presente sem comprometer a capacidade das gerações futuras. Considerando esse conceito, analise as afirmativas:<br><br>I. O desenvolvimento sustentável busca conciliar crescimento econômico, preservação ambiental e equidade social.<br>II. A sustentabilidade ambiental implica a utilização de recursos naturais de forma que a taxa de consumo não ultrapasse a taxa de regeneração.<br>III. O desenvolvimento sustentável é incompatível com qualquer forma de crescimento econômico.<br><br>Está correto o que se afirma em:",
+    "image": null,
+    "alternatives": [
+      "I, apenas.",
+      "II, apenas.",
+      "I e II, apenas.",
+      "I e III, apenas.",
+      "I, II e III."
+    ],
+    "correctAnswer": 2,
+    "explanation": "As afirmativas I e II estão corretas. A afirmativa III é falsa, pois o desenvolvimento sustentável não se opõe ao crescimento econômico, mas propõe que este ocorra de forma responsável e equilibrada com os pilares ambiental e social.",
+    "source": "ENADE"
+  },
+  {
+    "id": "2022_Q04",
+    "year": 2022,
+    "number": 4,
+    "section": "Formação Geral",
+    "category": "formacao_geral",
+    "subcategory": "Tecnologia e Sociedade",
+    "difficulty": "hard",
+    "tags": ["tecnologia", "ética", "inteligência artificial"],
+    "statement": "A crescente utilização de algoritmos de inteligência artificial (IA) em processos decisórios — como concessão de crédito, seleção de currículos e sistemas de justiça criminal — tem levantado debates éticos importantes. Sobre os desafios éticos da IA, assinale a alternativa correta:",
+    "image": null,
+    "alternatives": [
+      "Algoritmos de IA são sempre objetivos, pois se baseiam em dados e não em julgamentos humanos subjetivos.",
+      "O viés algorítmico pode ocorrer quando os dados de treinamento refletem preconceitos históricos presentes na sociedade.",
+      "A transparência dos algoritmos é garantida por lei em todos os países, assegurando o direito à explicação das decisões automatizadas.",
+      "Sistemas de IA não precisam de supervisão humana quando atingem altas taxas de acurácia.",
+      "A ética em IA é uma preocupação exclusivamente técnica, restrita aos desenvolvedores de software."
+    ],
+    "correctAnswer": 1,
+    "explanation": "O viés algorítmico é um fenômeno real e preocupante: quando os dados usados para treinar modelos de IA contêm preconceitos históricos (como discriminação racial ou de gênero), o algoritmo pode reproduzir e até amplificar esses vieses. As demais alternativas contêm afirmações incorretas ou simplistas.",
+    "source": "ENADE"
+  },
+  {
+    "id": "2021_Q05",
+    "year": 2021,
+    "number": 5,
+    "section": "Formação Geral",
+    "category": "formacao_geral",
+    "subcategory": "Diversidade Cultural",
+    "difficulty": "easy",
+    "tags": ["diversidade", "cultura", "inclusão"],
+    "statement": "O Brasil é reconhecido por sua diversidade cultural, resultado da contribuição de povos indígenas, africanos, europeus e asiáticos. No contexto educacional e profissional, a valorização dessa diversidade é essencial para:",
+    "image": null,
+    "alternatives": [
+      "Homogeneizar as diferenças culturais em prol de uma identidade nacional única.",
+      "Promover a inclusão e o respeito às diferentes manifestações culturais, combatendo preconceitos.",
+      "Priorizar a cultura europeia como referência para as demais manifestações culturais.",
+      "Limitar a discussão sobre diversidade ao ambiente acadêmico, evitando conflitos sociais.",
+      "Estabelecer uma hierarquia entre as culturas com base em critérios de desenvolvimento econômico."
+    ],
+    "correctAnswer": 1,
+    "explanation": "A valorização da diversidade cultural visa promover a inclusão e o respeito às diferenças, combatendo preconceitos e discriminações. As demais alternativas representam visões etnocêntricas, excludentes ou limitadas sobre o tema.",
+    "source": "ENADE"
+  }
+]

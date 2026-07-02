@@ -1,0 +1,36 @@
+// src/database/missions.json
+[
+  {
+    "id": "mission_001",
+    "type": "daily",
+    "title": "Resolva 5 questões",
+    "description": "Responda 5 questões hoje para completar esta missão",
+    "icon": "📝",
+    "current": 3,
+    "target": 5,
+    "xpReward": 30,
+    "expiresAt": "2026-07-03T00:00:00Z"
+  },
+  {
+    "id": "mission_002",
+    "type": "daily",
+    "title": "Acerte 3 consecutivas",
+    "description": "Tenha uma sequência de 3 acertos consecutivos",
+    "icon": "🎯",
+    "current": 2,
+    "target": 3,
+    "xpReward": 40,
+    "expiresAt": "2026-07-03T00:00:00Z"
+  },
+  {
+    "id": "mission_003",
+    "type": "daily",
+    "title": "Estude por 20 minutos",
+    "description": "Mantenha-se ativo na plataforma por 20 minutos",
+    "icon": "⏱️",
+    "current": 12,
+    "target": 20,
+    "xpReward": 25,
+    "expiresAt": "2026-07-03T00:00:00Z"
+  }
+]

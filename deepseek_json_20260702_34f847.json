@@ -1,0 +1,51 @@
+// src/database/achievements.json
+[
+  {
+    "id": "ach_001",
+    "name": "Primeira Questão",
+    "description": "Resolveu sua primeira questão",
+    "icon": "🎯",
+    "xpReward": 10,
+    "category": "iniciante"
+  },
+  {
+    "id": "ach_002",
+    "name": "Sequência de 7 Dias",
+    "description": "Manteve uma sequência de 7 dias consecutivos",
+    "icon": "🔥",
+    "xpReward": 50,
+    "category": "dedicação"
+  },
+  {
+    "id": "ach_003",
+    "name": "100 Questões",
+    "description": "Resolveu 100 questões",
+    "icon": "📚",
+    "xpReward": 100,
+    "category": "volume"
+  },
+  {
+    "id": "ach_004",
+    "name": "Perfeccionista",
+    "description": "Acertou 10 questões consecutivas",
+    "icon": "💎",
+    "xpReward": 75,
+    "category": "precisão"
+  },
+  {
+    "id": "ach_005",
+    "name": "Liga Ouro",
+    "description": "Alcançou a Liga Ouro",
+    "icon": "🥇",
+    "xpReward": 150,
+    "category": "ranking"
+  },
+  {
+    "id": "ach_006",
+    "name": "Mestre do ENADE",
+    "description": "Resolveu questões de todas as categorias",
+    "icon": "👑",
+    "xpReward": 300,
+    "category": "especial"
+  }
+]

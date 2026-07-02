@@ -1,0 +1,183 @@
+/* src/styles/main.css */
+:root {
+  /* Cores principais */
+  --color-green: #58CC02;
+  --color-green-dark: #46A302;
+  --color-green-light: #78E82A;
+  --color-blue: #1CB0F6;
+  --color-blue-dark: #1490D0;
+  --color-blue-light: #4DC8F8;
+
+  /* Neutros */
+  --color-white: #FFFFFF;
+  --color-gray-50: #F7F7F7;
+  --color-gray-100: #E5E5E5;
+  --color-gray-200: #CCCCCC;
+  --color-gray-300: #AFAFAF;
+  --color-gray-400: #8B8B8B;
+  --color-gray-500: #6B6B6B;
+  --color-gray-600: #4B4B4B;
+  --color-gray-700: #3B3B3B;
+  --color-gray-800: #2B2B2B;
+  --color-gray-900: #1A1A1A;
+
+  /* Feedback */
+  --color-success: #58CC02;
+  --color-error: #FF4B4B;
+  --color-warning: #FFC107;
+
+  /* Sombras */
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+  --shadow-xl: 0 12px 36px rgba(0,0,0,0.15);
+
+  /* Bordas */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 50%;
+
+  /* Fontes */
+  --font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 2rem;
+  --font-size-4xl: 2.5rem;
+
+  /* Transições */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.3s ease;
+  --transition-slow: 0.5s ease;
+
+  /* Layout */
+  --navbar-height: 60px;
+  --sidebar-width: 220px;
+  --sidebar-collapsed-width: 0px;
+}
+
+/* Reset */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-gray-50);
+  color: var(--color-gray-800);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-layout {
+  display: flex;
+  flex: 1;
+  margin-top: var(--navbar-height);
+}
+
+#main-content {
+  flex: 1;
+  padding: 24px;
+  margin-left: var(--sidebar-width);
+  min-height: calc(100vh - var(--navbar-height));
+  transition: margin-left var(--transition-base);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gray-200);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gray-300);
+}
+
+/* Text utilities */
+.text-green { color: var(--color-green); }
+.text-blue { color: var(--color-blue); }
+.text-center { text-align: center; }
+
+/* Page wrapper */
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  #sidebar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    top: auto;
+    z-index: 100;
+    width: 100%;
+    height: 64px;
+    flex-direction: row;
+    background: var(--color-white);
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.08);
+  }
+
+  .sidebar-menu {
+    flex-direction: row !important;
+    justify-content: space-around;
+    padding: 0 !important;
+  }
+
+  .sidebar-item {
+    flex-direction: column !important;
+    padding: 8px 4px !important;
+    font-size: var(--font-size-xs);
+    gap: 2px !important;
+  }
+
+  .sidebar-label {
+    font-size: 10px !important;
+  }
+
+  .sidebar-icon {
+    font-size: 20px !important;
+  }
+
+  #main-content {
+    margin-left: 0 !important;
+    padding: 16px;
+    padding-bottom: 80px;
+  }
+
+  .navbar-title {
+    display: none;
+  }
+}
